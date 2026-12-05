@@ -1,0 +1,83 @@
+{
+  "extName": {
+    "message": "Thumbnail Digest for YouTube"
+  },
+  "extDesc": {
+    "message": "Resuma qualquer vídeo do YouTube pelo menu de três pontinhos usando o Gemini sem precisar abrir o vídeo."
+  },
+  "menuSummarize": {
+    "message": "Resumir com Gemini"
+  },
+  "menuSummarizeSearch": {
+    "message": "Resumo detalhado com Gemini"
+  },
+  "modalTitle": {
+    "message": "Resumo do Vídeo com Gemini"
+  },
+  "modalLoading": {
+    "message": "Iniciando resumo..."
+  },
+  "statusFetchingCaptions": {
+    "message": "Buscando legendas do vídeo..."
+  },
+  "statusSummarizingTranscript": {
+    "message": "Legenda obtida — gerando resumo..."
+  },
+  "statusFallbackVideo": {
+    "message": "Sem legenda — analisando vídeo direto..."
+  },
+  "modalClose": {
+    "message": "Fechar resumo"
+  },
+  "modalCopy": {
+    "message": "Copiar resumo"
+  },
+  "modalCopied": {
+    "message": "Copiado!"
+  },
+  "modalOpenVideo": {
+    "message": "Abrir vídeo"
+  },
+  "modalDisclaimer": {
+    "message": "Resumo gerado por IA a partir das legendas/áudio do vídeo; podem ocorrer imprecisões."
+  },
+  "modalOpenSettings": {
+    "message": "Abrir configurações da extensão"
+  },
+  "modeShort": {
+    "message": "Curto"
+  },
+  "modeLong": {
+    "message": "Longo"
+  },
+  "errorNoApiKey": {
+    "message": "Chave da API do Gemini não configurada. Abra as configurações da extensão para adicionar sua chave."
+  },
+  "errorNoUrl": {
+    "message": "Não foi possível identificar a URL deste vídeo."
+  },
+  "errorGeneric": {
+    "message": "Erro ao resumir o vídeo:"
+  },
+  "errorQuota": {
+    "message": "Cota da API do Gemini atingida (HTTP 429). Aguarde um pouco ou verifique sua cota."
+  },
+  "optionsTitle": {
+    "message": "Resumidor YouTube com Gemini — Configurações"
+  },
+  "optionsApiKeyLabel": {
+    "message": "Chave da API do Gemini"
+  },
+  "optionsApiKeyPlaceholder": {
+    "message": "AIza..."
+  },
+  "optionsSave": {
+    "message": "Salvar"
+  },
+  "optionsSaved": {
+    "message": "Salvo!"
+  },
+  "optionsHint": {
+    "message": "Salva localmente no navegador. Crie sua chave no Google AI Studio."
+  }
+}

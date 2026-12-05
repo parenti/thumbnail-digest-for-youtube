@@ -1,0 +1,83 @@
+{
+  "extName": {
+    "message": "Thumbnail Digest for YouTube"
+  },
+  "extDesc": {
+    "message": "Summarize any YouTube video from the three-dots menu using Gemini without opening the video."
+  },
+  "menuSummarize": {
+    "message": "Summarize with Gemini"
+  },
+  "menuSummarizeSearch": {
+    "message": "Detailed summary with Gemini"
+  },
+  "modalTitle": {
+    "message": "Gemini Video Summary"
+  },
+  "modalLoading": {
+    "message": "Starting summary..."
+  },
+  "statusFetchingCaptions": {
+    "message": "Fetching video captions..."
+  },
+  "statusSummarizingTranscript": {
+    "message": "Captions ready — generating summary..."
+  },
+  "statusFallbackVideo": {
+    "message": "No captions found — analyzing video directly..."
+  },
+  "modalClose": {
+    "message": "Close summary dialog"
+  },
+  "modalCopy": {
+    "message": "Copy summary"
+  },
+  "modalCopied": {
+    "message": "Copied!"
+  },
+  "modalOpenVideo": {
+    "message": "Open video"
+  },
+  "modalDisclaimer": {
+    "message": "AI summary from video captions/audio; inaccuracies may occur."
+  },
+  "modalOpenSettings": {
+    "message": "Open extension settings"
+  },
+  "modeShort": {
+    "message": "Short"
+  },
+  "modeLong": {
+    "message": "Long"
+  },
+  "errorNoApiKey": {
+    "message": "Gemini API key is not configured. Open extension settings to add your key."
+  },
+  "errorNoUrl": {
+    "message": "Could not detect the video URL for this item."
+  },
+  "errorGeneric": {
+    "message": "Failed to summarize video:"
+  },
+  "errorQuota": {
+    "message": "Gemini API quota exceeded (HTTP 429). Please wait a moment or check your quota."
+  },
+  "optionsTitle": {
+    "message": "YouTube Gemini Summarizer — Settings"
+  },
+  "optionsApiKeyLabel": {
+    "message": "Gemini API Key"
+  },
+  "optionsApiKeyPlaceholder": {
+    "message": "AIza..."
+  },
+  "optionsSave": {
+    "message": "Save"
+  },
+  "optionsSaved": {
+    "message": "Saved!"
+  },
+  "optionsHint": {
+    "message": "Stored locally in your browser. Get a key in Google AI Studio."
+  }
+}
