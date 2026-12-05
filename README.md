@@ -6,6 +6,15 @@ Zero-build Chrome extension (**Manifest V3**) that adds a **Summarize with Gemin
 - **English:** [Quick Summary for YouTube (BYOK) — Technical Overview](https://docs.google.com/presentation/d/1Gv0OlggTdeS280CG6HbThcZPxnY2hEhU2CAa65HMH6k/edit)
 - **Português (PT-BR):** [Quick Summary for YouTube (BYOK) — Resumo Técnico](https://docs.google.com/presentation/d/1OhN5wa8vni6A3-vU5RqYOYgbciIrR8zyitxO287lZ6I/edit)
 
+## Screenshots
+| Three-dots Menu (Home) | Search Results |
+| :---: | :---: |
+| ![Home menu](assets/thumbnail-digest-yt-main-page.png) | ![Search results](assets/thumbnail-digest-yt-search-results.png) |
+
+| Short Summary | Long Summary |
+| :---: | :---: |
+| ![Short summary](assets/thumbnail-digest-yt-short-summary.png) | ![Long summary](assets/thumbnail-digest-yt-long-summary.png) |
+
 ## Features
 - **In-feed preview:** Works from YouTube video cards and watch pages (supports regular videos and Shorts; intentionally skips playlists, mixes, live streams, ads, upcoming premieres, posts, comments, and unplayable items).
 - **Short & Long modes:** Defaults to a concise summary (<180 words) with an in-modal `[Short | Long]` toggle that reuses cached transcripts.
